@@ -7,6 +7,7 @@ MQTT/HA bridge.
 
 ## Pages
 
+- **[Entities](entities.md)**: every entity group that linux2mqtt publishes.
 - **[Home Assistant](homeassistant.md)**: the entities, dashboard cards, the
   energy dashboard, MQTT topics, and availability.
 - **[Components](components.md)**: the CPU and GPU breakdown (utilization,
