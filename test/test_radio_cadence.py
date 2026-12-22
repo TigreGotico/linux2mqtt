@@ -6,6 +6,7 @@ import pytest
 from linux2mqtt import __main__ as app
 from linux2mqtt import radio
 
+
 def test_radio_scan_does_not_block_the_measurement_callback(monkeypatch):
     for name in ("RPI", "CPU", "GPU", "SYSTEM", "AUDIO", "MPRIS", "INA219"):
         monkeypatch.setattr(app.Config, f"USE_{name}", False)
