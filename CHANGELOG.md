@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2a1](https://github.com/TigreGotico/linux2mqtt/tree/0.1.2a1) (2026-12-22)
+
+[Full Changelog](https://github.com/TigreGotico/linux2mqtt/compare/0.1.1a4...0.1.2a1)
+
+**Merged pull requests:**
+
+- fix: offload radio scans off the measurement callback + docker log rotation [\#10](https://github.com/TigreGotico/linux2mqtt/pull/10) ([JarbasAl](https://github.com/JarbasAl))
+
 ## [0.1.1a4](https://github.com/TigreGotico/linux2mqtt/tree/0.1.1a4) (2026-09-26)
 
 [Full Changelog](https://github.com/TigreGotico/linux2mqtt/compare/0.1.1a3...0.1.1a4)
