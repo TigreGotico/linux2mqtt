@@ -489,7 +489,7 @@ class MQTTClient:
                 json_attributes_topic: Optional[str] = None,
                 precision: Optional[int] = None) -> None:
         payload = {
-            "name": f"{self._device_name} {name}",
+            "name": name,  # Home Assistant puts the name of the device in front
             "unique_id": f"{self._device_id}_{object_id}",
             "state_topic": state_topic,
             "value_template": value_template,
@@ -519,7 +519,7 @@ class MQTTClient:
                        value_template: str, device: dict,
                        device_class: Optional[str] = None) -> None:
         payload = {
-            "name": f"{self._device_name} {name}",
+            "name": name,  # Home Assistant puts the name of the device in front
             "unique_id": f"{self._device_id}_{object_id}",
             "state_topic": state_topic,
             "value_template": value_template,
@@ -535,7 +535,7 @@ class MQTTClient:
 
     def _base(self, name: str, object_id: str, device: dict) -> dict:
         return {
-            "name": f"{self._device_name} {name}",
+            "name": name,  # Home Assistant puts the name of the device in front
             "unique_id": f"{self._device_id}_{object_id}",
             "device": device,
             "availability_topic": self._availability,

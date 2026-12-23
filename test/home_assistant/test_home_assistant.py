@@ -76,10 +76,8 @@ class Bridge:
             self.process.kill()
 
     def entity(self, label):
-        # Home Assistant can put the device name in front of an entity name that starts with it
-        names = (f"{self.name} {label}", f"{self.name} {self.name} {label}")
         for state in json.loads(http(f"{HA}/api/states", self.token)):
-            if state["attributes"].get("friendly_name") in names:
+            if state["attributes"].get("friendly_name") == f"{self.name} {label}":
                 return state
         return {"entity_id": "", "state": None, "attributes": {}}
 
