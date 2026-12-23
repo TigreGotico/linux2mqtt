@@ -69,3 +69,7 @@ Power estimation, calibration, and the dataset/model live in
 ## License
 
 Apache-2.0
+
+## Home Assistant tests
+
+Start the [ha-testbed](https://github.com/OpenVoiceOS/ha-testbed) container, then run `TESTBED_HA=http://127.0.0.1:8123 pytest test/home_assistant`.
