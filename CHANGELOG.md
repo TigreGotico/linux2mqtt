@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.3a1](https://github.com/TigreGotico/linux2mqtt/tree/0.1.3a1) (2026-12-24)
+
+[Full Changelog](https://github.com/TigreGotico/linux2mqtt/compare/0.1.2a1...0.1.3a1)
+
+**Merged pull requests:**
+
+- fix: Home Assistant shows the device name once [\#18](https://github.com/TigreGotico/linux2mqtt/pull/18) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.2a1](https://github.com/TigreGotico/linux2mqtt/tree/0.1.2a1) (2026-12-22)
 
 [Full Changelog](https://github.com/TigreGotico/linux2mqtt/compare/0.1.1a4...0.1.2a1)
